@@ -1,0 +1,8 @@
+Recovery Methods:
+Email verification
+SMS OTP
+Security questions
+
+Verification Timeline:
+Automated: Immediate
+Manual review: 24–48 hours

@@ -1,0 +1,16 @@
+User Permissions Policy
+
+Standard users can:
+- View profile
+- Update personal details
+- Manage subscriptions
+
+Restricted actions:
+- Account deletion
+- Ownership transfer
+- Payment method fraud review
+
+Admin-required actions:
+- Enterprise account modifications
+- Billing disputes
+- Security escalations

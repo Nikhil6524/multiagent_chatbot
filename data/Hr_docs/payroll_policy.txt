@@ -1,0 +1,21 @@
+Salary Payment Schedule
+Salaries are paid on the last working day of each month
+Payments are made via direct bank transfer
+Payslips are available through employee self-service portal
+
+Salary Components:
+Basic Pay
+House Rent Allowance (HRA)
+Performance Bonus
+Provident Fund Contribution
+Tax Deductions
+
+Overtime Policy:
+Overtime applies only to eligible roles
+Paid at 1.5x hourly rate
+Requires prior managerial approval
+
+Payroll Issues:
+For salary discrepancies:
+Contact payroll@company.com
+Resolution timeline: 5 business days

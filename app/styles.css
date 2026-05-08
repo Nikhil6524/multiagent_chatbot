@@ -1,0 +1,216 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap");
+
+:root {
+	--bg-900: #05070c;
+	--bg-800: #0a0f1a;
+	--bg-700: #101827;
+	--card: rgba(8, 12, 20, 0.82);
+	--card-strong: rgba(16, 26, 40, 0.9);
+	--border: rgba(120, 190, 255, 0.2);
+	--text-100: #0a0a0a;
+	--text-200: #0a0a0a;
+	--metric-label: #0a0a0a;
+	--metric-value: #0a0a0a;
+	--accent: #24f0d0;
+	--accent-warm: #ff7d4d;
+	--shadow: 0 30px 70px rgba(0, 0, 0, 0.6);
+}
+
+html, body, [class*="css"] {
+	font-family: "Space Grotesk", sans-serif;
+	color: var(--text-100);
+}
+
+body {
+	background: radial-gradient(circle at 12% 15%, rgba(36, 240, 208, 0.2), transparent 38%),
+				radial-gradient(circle at 88% 12%, rgba(79, 120, 255, 0.18), transparent 42%),
+				radial-gradient(circle at 70% 80%, rgba(255, 125, 77, 0.12), transparent 45%),
+				linear-gradient(135deg, #04060b 0%, #0a0f1a 40%, #10192a 100%);
+}
+
+.stApp {
+	background: transparent;
+}
+
+.hero {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 2rem;
+	padding: 1.6rem 2rem;
+	border-radius: 24px;
+	background: linear-gradient(140deg, rgba(36, 240, 208, 0.18), rgba(10, 15, 26, 0.95));
+	border: 1px solid var(--border);
+	box-shadow: var(--shadow);
+	margin-bottom: 1.5rem;
+}
+
+.hero-text h1 {
+	font-size: 2.6rem;
+	margin: 0.2rem 0 0.6rem;
+}
+
+.hero-text p {
+	margin: 0;
+	color: var(--text-200);
+	font-size: 1.1rem;
+	max-width: 620px;
+}
+
+.badge {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.4rem;
+	padding: 0.35rem 0.9rem;
+	border-radius: 999px;
+	background: rgba(255, 125, 77, 0.18);
+	color: #0a0a0a;
+	font-size: 0.9rem;
+	font-weight: 600;
+	letter-spacing: 0.02em;
+}
+
+.hero-card {
+	min-width: 220px;
+	padding: 1.2rem 1.4rem;
+	border-radius: 18px;
+	background: var(--card-strong);
+	border: 1px solid var(--border);
+}
+
+.hero-label {
+	font-size: 0.85rem;
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+	color: #ffffff;
+}
+
+.hero-value {
+	font-size: 1.8rem;
+	font-weight: 700;
+	margin-top: 0.4rem;
+	color: #ffffff;
+}
+
+.hero-sub {
+	margin-top: 0.4rem;
+	font-size: 0.9rem;
+	color: #ffffff;
+}
+
+.response-box {
+	padding: 1.2rem 1.3rem;
+	border-radius: 16px;
+	background: linear-gradient(135deg, rgba(36, 240, 208, 0.85), rgba(79, 120, 255, 0.85));
+	border: 1px solid rgba(6, 10, 18, 0.4);
+	color: #05070c;
+	box-shadow: var(--shadow);
+	line-height: 1.6;
+}
+
+.empty-state {
+	padding: 2rem;
+	border-radius: 18px;
+	background: var(--card);
+	border: 1px dashed var(--border);
+	text-align: center;
+	color: var(--text-200);
+}
+
+.stButton > button {
+	background: linear-gradient(120deg, var(--accent), #4f78ff);
+	border: none;
+	color: #05070c;
+	padding: 0.65rem 1rem;
+	border-radius: 14px;
+	font-weight: 700;
+	transition: transform 0.2s ease, box-shadow 0.2s ease;
+	box-shadow: 0 12px 36px rgba(36, 240, 208, 0.25);
+}
+
+.stButton > button:hover {
+	transform: translateY(-1px);
+}
+
+.stTextArea textarea {
+	background: rgba(8, 12, 20, 0.95);
+	color: var(--text-100);
+	border-radius: 14px;
+	border: 1px solid var(--border);
+}
+
+.stTabs [data-baseweb="tab"] {
+	font-weight: 600;
+	color: var(--text-200);
+}
+
+.stTabs [data-baseweb="tab"][aria-selected="true"] {
+	color: #0a0a0a;
+}
+
+.stTabs [data-baseweb="tab-panel"] {
+	background: var(--card);
+	border: 1px solid var(--border);
+	border-radius: 16px;
+	padding: 1rem;
+	color: var(--text-100);
+}
+
+
+.stMarkdown,
+.stMarkdown p,
+.stMarkdown li,
+.stMarkdown span,
+.stText,
+.stText p,
+.stJson {
+	color: var(--text-100);
+}
+
+.stMetricLabel {
+	color: var(--metric-label);
+}
+
+.stMetricValue {
+	color: var(--metric-value);
+}
+
+[data-testid="stMetricLabel"],
+[data-testid="stMetricValue"],
+div[data-testid="stMetricValue"] span {
+	color: #0a0a0a !important;
+}
+
+.stExpander {
+	border: 1px solid var(--border);
+	border-radius: 14px;
+	background: var(--card);
+}
+
+.stExpander header {
+	color: var(--text-100);
+}
+
+.stExpander [data-testid="stMarkdownContainer"],
+.stExpander [data-testid="stMarkdownContainer"] p,
+.stExpander [data-testid="stMarkdownContainer"] span,
+.stExpander [data-testid="stMarkdownContainer"] li,
+.stExpander [data-testid="stCaptionContainer"] {
+	color: #ffffff;
+}
+
+.stSidebar h2 {
+	color: #ffffff;
+}
+
+.stSidebar [data-testid="stMarkdownContainer"] strong,
+.stSidebar [data-testid="stMarkdownContainer"] li {
+	color: #ffffff;
+}
+
+@media (max-width: 980px) {
+	.hero {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+}

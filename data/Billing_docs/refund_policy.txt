@@ -1,0 +1,26 @@
+Refund Eligibility
+
+Customers are eligible for refunds if:
+Subscription canceled within 30 days of purchase
+Duplicate payment detected
+Service outage exceeding SLA commitments
+Incorrect billing charges
+
+Non-Refundable Cases:
+Partial month usage after 30 days
+Promotional purchases
+Add-on services already consumed
+
+Refund Process:
+Submit refund request via billing portal
+Verification by billing team
+Approval or rejection within 5 business days
+Approved refunds processed within 7–10 business days
+
+Refund Methods:
+Original payment method
+Bank transfer
+Wallet credit (where applicable)
+
+Failed Refunds:
+If refund fails, customer support must be contacted.

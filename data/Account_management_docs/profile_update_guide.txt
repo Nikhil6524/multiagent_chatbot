@@ -1,0 +1,18 @@
+Profile Update Guide
+
+Users can update:
+- Name
+- Email
+- Phone number
+- Billing address
+
+Restrictions:
+- Username cannot be changed
+- Government ID changes require support approval
+
+Verification:
+Sensitive updates require OTP verification.
+
+Processing Time:
+Most updates are immediate.
+Manual reviews may take 24–48 hours.

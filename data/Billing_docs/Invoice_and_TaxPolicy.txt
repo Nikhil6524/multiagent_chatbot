@@ -1,0 +1,9 @@
+Invoice Access:
+Available in billing dashboard
+Downloadable as PDF
+
+GST/VAT Compliance:
+Tax invoices generated automatically
+
+Invoice Corrections:
+Requests must be submitted within 15 days

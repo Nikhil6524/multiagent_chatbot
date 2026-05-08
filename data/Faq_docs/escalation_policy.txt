@@ -1,0 +1,20 @@
+Customer Support Escalation Policy
+
+Escalation Levels:
+Level 1:
+General customer support
+
+Level 2:
+Billing or account specialists
+
+Level 3:
+Technical engineering team
+
+Level 4:
+Security and compliance team
+
+Escalation Triggers:
+- Unresolved issue after 48 hours
+- Security breach
+- Financial disputes
+- System-wide outage

@@ -1,0 +1,15 @@
+Plan Types:
+Basic
+Professional
+Enterprise
+Upgrades:
+Immediate activation
+Pro-rated billing applies
+Downgrades:
+Effective next billing cycle
+Cancellation:
+Can be requested anytime
+Access remains until billing period ends
+Auto-Renewal:
+Enabled by default
+Can be disabled from account settings

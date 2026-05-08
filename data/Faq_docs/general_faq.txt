@@ -1,0 +1,13 @@
+General FAQ
+
+Q: How do I contact support?
+A: Support is available via email, live chat, and phone.
+
+Q: What are support hours?
+A: 24/7 for critical issues, standard support from 9 AM–6 PM.
+
+Q: How do I reset my password?
+A: Use the Forgot Password option on the login page.
+
+Q: How do I cancel my subscription?
+A: Manage subscription settings in billing dashboard.

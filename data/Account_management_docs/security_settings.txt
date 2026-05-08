@@ -1,0 +1,21 @@
+Security Settings Policy
+
+Available security features:
+- Two-factor authentication (2FA)
+- Password reset
+- Device management
+- Login alerts
+
+Recommended:
+Enable 2FA for all users.
+
+Password Policy:
+- Minimum 8 characters
+- One uppercase
+- One number
+- One special character
+
+Security alerts are sent for:
+- New device login
+- Password changes
+- Suspicious access attempts

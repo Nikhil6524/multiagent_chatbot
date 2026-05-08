@@ -1,0 +1,10 @@
+Two-Factor Authentication:
+Recommended for all users.
+
+Suspicious Activity:
+Accounts may be temporarily frozen.
+
+Data Protection:
+AES encryption
+Secure session handling
+Device recognition alerts

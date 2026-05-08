@@ -1,0 +1,17 @@
+Common Causes:
+Insufficient balance
+Card expiration
+Payment gateway timeout
+Bank restrictions
+
+Resolution Steps:
+Verify payment details
+Retry payment
+Contact bank
+Use alternate payment method
+
+Retry Attempts:
+System retries failed payments up to 3 times.
+
+Account Suspension:
+Accounts may be suspended after repeated failures.

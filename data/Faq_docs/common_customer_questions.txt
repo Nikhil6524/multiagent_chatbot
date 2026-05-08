@@ -1,0 +1,9 @@
+Common Customer Questions
+
+- How do I request a refund?
+- Why was my payment declined?
+- Why is my account locked?
+- How do I enable 2FA?
+- How do I update billing details?
+- How do I contact enterprise support?
+- How do I dispute charges?
